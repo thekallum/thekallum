@@ -141,7 +141,7 @@ Uma versão web do MongoDB Compass, containerizada e pronta para deploy, permiti
     </td>
     <td align="center">
       <a href="https://github.com/thekallum">
-        <img height="180em" src="https://github-stats.discloud.app/api/top-langs/?username=thekallum&show_icons=true&count_private=true&include_all_commits=true&theme=react&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E2E8F0&v=1" alt="Top Languages" />
+        <img height="180em" src="https://github-stats.discloud.app/api/top-langs/?username=thekallum&show_icons=true&count_private=true&include_all_commits=true&theme=react&layout=donut&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E2E8F0&v=1" alt="Top Languages" />
       </a>
     </td>
   </tr>
