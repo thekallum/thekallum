@@ -103,12 +103,12 @@ Um bot discord para verificação de usuários em servidores.
 </td>
 <td width="33%" valign="top">
 
-### 🐾 [Focinho Map](https://focinhomap.discloud.app/)
+### 🎨 [Live UI Preview for Embeds](https://marketplace.visualstudio.com/items?itemName=thekallum.embed-ui-preview)
 
- Focinho Map é uma plataforma gratuita que conecta donos de pets a pessoas que os encontram, usando a tecnologia de QR Code para enviar alertas de localização em tempo real. 
+Live preview em tempo real de Embeds, Components V2 e anexos direto no VS Code.
 
-![Python](https://img.shields.io/badge/Python-3.8+-3776AB?logo=python&logoColor=white&style=for-the-badge)
-![Flask](https://img.shields.io/badge/Flask-green?logo=flask&logoColor=white&style=for-the-badge)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.6+-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
+![VS Code](https://img.shields.io/badge/VS_Code-1.90+-007ACC?logo=visualstudiocode&logoColor=white&style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Em_Desenvolvimento-yellow?logo=github&style=for-the-badge)
 
 </td>
